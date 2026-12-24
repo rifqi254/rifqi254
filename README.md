@@ -13,36 +13,11 @@
 
 </div>
 
-<img src="./assets/section-dragon-about.svg" width="100%" alt="About Me" />
+<img src="./assets/panel-about.svg" width="100%" alt="About Me" />
 
-<div align="center">
+<img src="./assets/panel-stack.svg" width="100%" alt="Tech Stack" />
 
-🎓 Mahasiswa Informatika di **UIN Sultan Maulana Hasanuddin Banten**
-
-💻 Suka membangun **web dan aplikasi mobile** yang rapi, cepat, dan enak dipakai
-
-🏫 Sedang membangun **SIKURMA** — Sistem Kurikulum Madrasah untuk **MA Negeri 5 Ciamis**
-
-🌐 Tertarik pada teknologi dan kebijakan publik · 🤝 Terbuka untuk kolaborasi
-
-</div>
-
-<img src="./assets/section-dragon-stack.svg" width="100%" alt="Tech Stack" />
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,python,flutter,git,github&theme=dark&perline=7" alt="Tech stack icons" />
-
-![HTML5](https://img.shields.io/badge/HTML5-e34f26?style=for-the-badge&logo=html5&logoColor=white&labelColor=0b1e3a)
-![CSS3](https://img.shields.io/badge/CSS3-1572b6?style=for-the-badge&logo=css3&logoColor=white&labelColor=0b1e3a)
-![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=for-the-badge&logo=javascript&logoColor=black&labelColor=0b1e3a)
-![Python](https://img.shields.io/badge/Python-3776ab?style=for-the-badge&logo=python&logoColor=white&labelColor=0b1e3a)
-![Flutter](https://img.shields.io/badge/Flutter-02569b?style=for-the-badge&logo=flutter&logoColor=white&labelColor=0b1e3a)
-![Git](https://img.shields.io/badge/Git-f05032?style=for-the-badge&logo=git&logoColor=white&labelColor=0b1e3a)
-
-</div>
-
-<img src="./assets/section-dragon-pacman.svg" width="100%" alt="Pac-Man Contributions" />
+<img src="./assets/panel-pacman.svg" width="100%" alt="Pac-Man Contributions" />
 
 <div align="center">
 
@@ -66,7 +41,7 @@
 
 </div>
 
-<img src="./assets/section-dragon-projects.svg" width="100%" alt="Featured Projects" />
+<img src="./assets/panel-projects.svg" width="100%" alt="Featured Projects" />
 
 <div align="center">
 
@@ -77,7 +52,7 @@
 
 </div>
 
-<img src="./assets/section-dragon-stats.svg" width="100%" alt="GitHub Stats" />
+<img src="./assets/panel-stats.svg" width="100%" alt="GitHub Stats" />
 
 <div align="center">
 
