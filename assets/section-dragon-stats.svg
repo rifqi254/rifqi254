@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 76" width="1200" height="76" role="img" aria-label="GITHUB STATS">
+<defs>
+<linearGradient id="holo" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#082f49"/><stop offset=".35" stop-color="#0c4a6e"/>
+<stop offset=".62" stop-color="#155e75"/><stop offset=".85" stop-color="#164e63"/>
+<stop offset="1" stop-color="#052e2b"/>
+</linearGradient>
+<linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ffffff"/><stop offset=".3" stop-color="#e0f2fe"/>
+<stop offset=".47" stop-color="#38bdf8"/><stop offset=".53" stop-color="#f8fafc"/>
+<stop offset=".72" stop-color="#64748b"/><stop offset="1" stop-color="#e2e8f0"/>
+</linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#22d3ee"/><stop offset=".55" stop-color="#38bdf8"/>
+<stop offset="1" stop-color="#a3e635"/>
+</linearGradient>
+<radialGradient id="chromeBall" cx=".32" cy=".28" r=".95">
+<stop offset="0" stop-color="#ffffff"/><stop offset=".3" stop-color="#bae6fd"/>
+<stop offset=".6" stop-color="#38bdf8"/><stop offset=".85" stop-color="#1d4ed8"/>
+<stop offset="1" stop-color="#0f172a"/>
+</radialGradient>
+<linearGradient id="dragonBody" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0e7490"/><stop offset=".55" stop-color="#155e75"/>
+<stop offset="1" stop-color="#082f49"/>
+</linearGradient>
+<linearGradient id="wing" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#67e8f9" stop-opacity=".95"/>
+<stop offset="1" stop-color="#0369a1" stop-opacity=".75"/>
+</linearGradient>
+<linearGradient id="fire" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#fff7cc"/><stop offset=".3" stop-color="#facc15"/>
+<stop offset=".65" stop-color="#f97316"/><stop offset="1" stop-color="#dc2626" stop-opacity=".15"/>
+</linearGradient>
+<pattern id="checker" width="36" height="36" patternUnits="userSpaceOnUse">
+<rect width="36" height="36" fill="#e2e8f0"/><rect width="18" height="18" fill="#0b1e3a"/>
+<rect x="18" y="18" width="18" height="18" fill="#0b1e3a"/>
+</pattern>
+<pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
+<circle cx="6" cy="6" r="2.6" fill="#7dd3fc" opacity=".28"/>
+</pattern>
+</defs>
+<rect width="1200" height="76" rx="20" fill="url(#holo)" stroke="#38bdf8" stroke-width="2"/>
+<rect x="4" y="4" width="1192" height="30" rx="15" fill="#ffffff" opacity=".14"/>
+<rect x="0" y="66" width="1200" height="10" fill="url(#checker)" opacity=".85"/>
+<circle cx="44" cy="36" r="23" fill="#2563eb" stroke="#e0f2fe" stroke-width="3"/>
+<text x="44" y="46" text-anchor="middle" font-size="23" fill="#ffffff">★</text>
+<text x="84" y="48" font-family="'Arial Black', 'Segoe UI', Arial, sans-serif" font-size="28" letter-spacing="2.5" fill="url(#chrome)" stroke="#04142a" stroke-width="1">GITHUB STATS</text>
+<text x="1166" y="45" text-anchor="end" font-family="Consolas, monospace" font-size="15" font-weight="bold" fill="#7dd3fc">// stats.sys</text>
+<polygon points="1108,11 1110.42,19.58 1119,22 1110.42,24.42 1108,33 1105.58,24.42 1097,22 1105.58,19.58" fill="#e0f2fe">
+<animate attributeName="opacity" values="1;.15;1" dur="2.2s" begin="-0.4s" repeatCount="indefinite"/>
+</polygon>
+</svg>
