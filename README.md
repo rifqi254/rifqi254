@@ -43,11 +43,25 @@
 <br/>
 </div>
 
-<img src="./assets/bar-3d.svg" width="100%" alt="3d_contributions.exe" />
+<img src="./assets/bar-pacman.svg" width="100%" alt="pacman_contributions.exe" />
 
 <div align="center">
 <br/>
-<img alt="Grafik kontribusi GitHub 3D" src="./profile-3d-contrib/profile-season-animate.svg" width="100%" />
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/rifqi254/rifqi254/output/pacman-contribution-graph-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/rifqi254/rifqi254/output/pacman-contribution-graph-light.svg"
+  />
+  <img
+    alt="Pac-Man Contribution Graph"
+    src="https://raw.githubusercontent.com/rifqi254/rifqi254/output/pacman-contribution-graph-light.svg"
+    width="100%"
+  />
+</picture>
 <br/>
 </div>
 
