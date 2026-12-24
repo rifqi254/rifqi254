@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-label="Rifqi Maulana - Y2K chromatic banner">
+<defs>
+<linearGradient id="holo" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#7dd3fc"/><stop offset=".28" stop-color="#c4b5fd"/>
+<stop offset=".52" stop-color="#f9a8d4"/><stop offset=".76" stop-color="#fde68a"/>
+<stop offset="1" stop-color="#86efac"/>
+</linearGradient>
+<linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ffffff"/><stop offset=".28" stop-color="#dbeafe"/>
+<stop offset=".46" stop-color="#7dd3fc"/><stop offset=".52" stop-color="#f0abfc"/>
+<stop offset=".58" stop-color="#ffffff"/><stop offset=".78" stop-color="#94a3b8"/>
+<stop offset="1" stop-color="#e2e8f0"/>
+</linearGradient>
+<radialGradient id="chromeBall" cx=".32" cy=".28" r=".95">
+<stop offset="0" stop-color="#ffffff"/><stop offset=".3" stop-color="#bae6fd"/>
+<stop offset=".58" stop-color="#f9a8d4"/><stop offset=".82" stop-color="#818cf8"/>
+<stop offset="1" stop-color="#475569"/>
+</radialGradient>
+<linearGradient id="rainbow" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#ff4fa3"/><stop offset=".25" stop-color="#ffb020"/>
+<stop offset=".5" stop-color="#a3e635"/><stop offset=".75" stop-color="#22d3ee"/>
+<stop offset="1" stop-color="#a78bfa"/>
+</linearGradient>
+<pattern id="checker" width="36" height="36" patternUnits="userSpaceOnUse">
+<rect width="36" height="36" fill="#ffffff"/><rect width="18" height="18" fill="#111827"/>
+<rect x="18" y="18" width="18" height="18" fill="#111827"/>
+</pattern>
+<pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
+<circle cx="6" cy="6" r="3" fill="#ffffff" opacity=".35"/>
+</pattern>
+<clipPath id="clip"><rect width="1200" height="440" rx="30"/></clipPath></defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="440" fill="url(#holo)"/>
+<rect width="1200" height="440" fill="url(#dots)"/>
+<circle cx="1050" cy="-40" r="300" fill="#ffffff" opacity=".28"/>
+<circle cx="80" cy="430" r="260" fill="#ff4fa3" opacity=".22"/>
+<!-- rainbow arcs -->
+<g fill="none" stroke-linecap="round" opacity=".9">
+<path d="M-60,360 A300,300 0 0 1 540,360" stroke="#ff4fa3" stroke-width="17"/>
+<path d="M-42,360 A282,282 0 0 1 522,360" stroke="#ffb020" stroke-width="17"/>
+<path d="M-24,360 A264,264 0 0 1 504,360" stroke="#a3e635" stroke-width="17"/>
+<path d="M-6,360 A246,246 0 0 1 486,360" stroke="#22d3ee" stroke-width="17"/>
+</g>
+<circle cx="948" cy="55" r="11" fill="rgba(255,255,255,.22)" stroke="rgba(255,255,255,.75)" stroke-width="1.4"/><circle cx="550" cy="122" r="13" fill="rgba(255,255,255,.22)" stroke="rgba(255,255,255,.75)" stroke-width="1.4"/><circle cx="314" cy="234" r="7" fill="rgba(255,255,255,.22)" stroke="rgba(255,255,255,.75)" stroke-width="1.4"/><circle cx="329" cy="303" r="14" fill="rgba(255,255,255,.22)" stroke="rgba(255,255,255,.75)" stroke-width="1.4"/><circle cx="719" cy="206" r="12" fill="rgba(255,255,255,.22)" stroke="rgba(255,255,255,.75)" stroke-width="1.4"/><circle cx="897" cy="45" r="7" fill="rgba(255,255,255,.22)" stroke="rgba(255,255,255,.75)" stroke-width="1.4"/><circle cx="56" cy="339" r="14" fill="rgba(255,255,255,.22)" stroke="rgba(255,255,255,.75)" stroke-width="1.4"/><circle cx="936" cy="129" r="5" fill="rgba(255,255,255,.22)" stroke="rgba(255,255,255,.75)" stroke-width="1.4"/><circle cx="98" cy="145" r="15" fill="rgba(255,255,255,.22)" stroke="rgba(255,255,255,.75)" stroke-width="1.4"/><circle cx="1017" cy="87" r="13" fill="rgba(255,255,255,.22)" stroke="rgba(255,255,255,.75)" stroke-width="1.4"/><circle cx="478" cy="301" r="5" fill="rgba(255,255,255,.22)" stroke="rgba(255,255,255,.75)" stroke-width="1.4"/><circle cx="608" cy="262" r="10" fill="rgba(255,255,255,.22)" stroke="rgba(255,255,255,.75)" stroke-width="1.4"/><circle cx="138" cy="203" r="12" fill="rgba(255,255,255,.22)" stroke="rgba(255,255,255,.75)" stroke-width="1.4"/><circle cx="395" cy="130" r="10" fill="rgba(255,255,255,.22)" stroke="rgba(255,255,255,.75)" stroke-width="1.4"/><circle cx="988" cy="345" r="4" fill="rgba(255,255,255,.22)" stroke="rgba(255,255,255,.75)" stroke-width="1.4"/><circle cx="147" cy="174" r="5" fill="rgba(255,255,255,.22)" stroke="rgba(255,255,255,.75)" stroke-width="1.4"/><circle cx="644" cy="320" r="13" fill="rgba(255,255,255,.22)" stroke="rgba(255,255,255,.75)" stroke-width="1.4"/><circle cx="37" cy="89" r="4" fill="rgba(255,255,255,.22)" stroke="rgba(255,255,255,.75)" stroke-width="1.4"/><circle cx="251" cy="93" r="12" fill="rgba(255,255,255,.22)" stroke="rgba(255,255,255,.75)" stroke-width="1.4"/><circle cx="878" cy="143" r="7" fill="rgba(255,255,255,.22)" stroke="rgba(255,255,255,.75)" stroke-width="1.4"/><circle cx="432" cy="307" r="4" fill="rgba(255,255,255,.22)" stroke="rgba(255,255,255,.75)" stroke-width="1.4"/><circle cx="88" cy="93" r="6" fill="rgba(255,255,255,.22)" stroke="rgba(255,255,255,.75)" stroke-width="1.4"/><circle cx="304" cy="188" r="7" fill="rgba(255,255,255,.22)" stroke="rgba(255,255,255,.75)" stroke-width="1.4"/><circle cx="1160" cy="347" r="5" fill="rgba(255,255,255,.22)" stroke="rgba(255,255,255,.75)" stroke-width="1.4"/><circle cx="1134" cy="320" r="12" fill="rgba(255,255,255,.22)" stroke="rgba(255,255,255,.75)" stroke-width="1.4"/><circle cx="1126" cy="358" r="6" fill="rgba(255,255,255,.22)" stroke="rgba(255,255,255,.75)" stroke-width="1.4"/>
+<!-- CD disc -->
+<g>
+<animateTransform attributeName="transform" type="rotate" from="0 958 196" to="360 958 196" dur="14s" repeatCount="indefinite"/>
+<circle cx="958" cy="196" r="138" fill="url(#chromeBall)" stroke="#ffffff" stroke-width="3"/>
+<circle cx="958" cy="196" r="112" fill="none" stroke="rgba(255,255,255,.65)" stroke-width="2"/>
+<circle cx="958" cy="196" r="86" fill="none" stroke="rgba(17,24,39,.18)" stroke-width="2"/>
+<path d="M958,58 A138,138 0 0 1 1076,132 L958,196 Z" fill="#ff4fa3" opacity=".4"/>
+<path d="M958,334 A138,138 0 0 1 840,260 L958,196 Z" fill="#22d3ee" opacity=".45"/>
+<path d="M1096,196 A138,138 0 0 1 1026,314 L958,196 Z" fill="#a3e635" opacity=".38"/>
+<circle cx="958" cy="196" r="40" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<circle cx="958" cy="196" r="17" fill="url(#holo)" stroke="#94a3b8" stroke-width="2"/>
+</g>
+<text x="958" y="368" text-anchor="middle" font-family="Consolas, monospace" font-size="15" font-weight="bold" letter-spacing="3" fill="#1e1b4b">★ RIFQI ★ MIX ★ 2000 ★</text>
+<!-- chrome spheres + deco -->
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -16;0 0" dur="5s" begin="-0s" repeatCount="indefinite"/>
+<circle cx="742" cy="92" r="34" fill="url(#chromeBall)" stroke="rgba(255,255,255,.8)" stroke-width="1.5"/>
+<ellipse cx="730.1" cy="76.7" rx="10.88" ry="6.12" fill="#fff" opacity=".95" transform="rotate(-25 730.1 76.7)"/>
+</g>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -16;0 0" dur="4.4s" begin="-1.2s" repeatCount="indefinite"/>
+<circle cx="1132" cy="348" r="26" fill="url(#chromeBall)" stroke="rgba(255,255,255,.8)" stroke-width="1.5"/>
+<ellipse cx="1122.9" cy="336.3" rx="8.32" ry="4.68" fill="#fff" opacity=".95" transform="rotate(-25 1122.9 336.3)"/>
+</g>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -16;0 0" dur="5.6s" begin="-2s" repeatCount="indefinite"/>
+<circle cx="806" cy="322" r="19" fill="url(#chromeBall)" stroke="rgba(255,255,255,.8)" stroke-width="1.5"/>
+<ellipse cx="799.35" cy="313.45" rx="6.08" ry="3.42" fill="#fff" opacity=".95" transform="rotate(-25 799.35 313.45)"/>
+</g>
+<path d="M716,226.4 C686.0,208.4 693.2,183.2 705.92,183.2 C712.4,183.2 716,189.2 716,195.2 C716,189.2 719.6,183.2 726.08,183.2 C738.8,183.2 746.0,208.4 716,226.4 Z" fill="#ff4fa3" stroke="#fff" stroke-width="2">
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="3.2s" begin="-0.4s" repeatCount="indefinite"/>
+</path>
+<path d="M1128,106.45 C1106.75,93.7 1111.85,75.85 1120.86,75.85 C1125.45,75.85 1128,80.1 1128,84.35 C1128,80.1 1130.55,75.85 1135.14,75.85 C1144.15,75.85 1149.25,93.7 1128,106.45 Z" fill="#ff7ac0" stroke="#fff" stroke-width="2">
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="2.8s" begin="-1.4s" repeatCount="indefinite"/>
+</path>
+<polygon points="120,46 125.28,64.72 144,70 125.28,75.28 120,94 114.72,75.28 96,70 114.72,64.72" fill="#ffffff">
+<animate attributeName="opacity" values="1;.15;1" dur="2.2s" begin="-0s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="rotate" values="0 120 70;90 120 70" dur="4.4s" begin="-0s" repeatCount="indefinite"/>
+</polygon>
+<polygon points="668,131 672.18,145.82 687,150 672.18,154.18 668,169 663.82,154.18 649,150 663.82,145.82" fill="#ffffff">
+<animate attributeName="opacity" values="1;.15;1" dur="2.6s" begin="-0.8s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="rotate" values="0 668 150;90 668 150" dur="5.2s" begin="-0.8s" repeatCount="indefinite"/>
+</polygon>
+<polygon points="420,41 423.3,52.7 435,56 423.3,59.3 420,71 416.7,59.3 405,56 416.7,52.7" fill="#fff7ad">
+<animate attributeName="opacity" values="1;.15;1" dur="2.0s" begin="-1.5s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="rotate" values="0 420 56;90 420 56" dur="4.0s" begin="-1.5s" repeatCount="indefinite"/>
+</polygon>
+<polygon points="1096,217 1100.62,233.38 1117,238 1100.62,242.62 1096,259 1091.38,242.62 1075,238 1091.38,233.38" fill="#ffffff">
+<animate attributeName="opacity" values="1;.15;1" dur="2.4s" begin="-0.3s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="rotate" values="0 1096 238;90 1096 238" dur="4.8s" begin="-0.3s" repeatCount="indefinite"/>
+</polygon>
+<polygon points="64,283 67.74,296.26 81,300 67.74,303.74 64,317 60.26,303.74 47,300 60.26,296.26" fill="#ffffff">
+<animate attributeName="opacity" values="1;.15;1" dur="2.8s" begin="-1.1s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="rotate" values="0 64 300;90 64 300" dur="5.6s" begin="-1.1s" repeatCount="indefinite"/>
+</polygon>
+<!-- window pill -->
+<g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<rect x="66" y="52" width="330" height="42" rx="21" fill="rgba(255,255,255,.82)" stroke="#111827" stroke-width="2"/>
+<circle cx="92" cy="73" r="7" fill="#ff4fa3"/><circle cx="114" cy="73" r="7" fill="#ffb020"/><circle cx="136" cy="73" r="7" fill="#22c55e"/>
+<text x="156" y="80" font-size="16" font-weight="700" letter-spacing="1.5" fill="#1e1b4b">welcome_to_my_page.exe</text>
+<!-- chrome name with chromatic aberration -->
+<g font-family="'Arial Black', 'Segoe UI', Arial, sans-serif" font-size="84" letter-spacing="1">
+<text x="64" y="196" fill="#ff2e9a" opacity=".75">RIFQI</text>
+<text x="72" y="196" fill="#00cfff" opacity=".75">RIFQI</text>
+<text x="68" y="196" fill="url(#chrome)" stroke="#1e1b4b" stroke-width="2.4">RIFQI</text>
+<text x="64" y="282" fill="#ff2e9a" opacity=".75">MAULANA</text>
+<text x="72" y="282" fill="#00cfff" opacity=".75">MAULANA</text>
+<text x="68" y="282" fill="url(#chrome)" stroke="#1e1b4b" stroke-width="2.4">MAULANA</text>
+</g>
+<rect x="68" y="302" width="520" height="44" rx="22" fill="#111827"/>
+<rect x="68" y="302" width="520" height="20" rx="10" fill="#ffffff" opacity=".18"/>
+<text x="328" y="331" text-anchor="middle" font-size="19" font-weight="800" letter-spacing="2" fill="#ffffff">✦ INFORMATICS ✦ WEB ✦ FLUTTER ✦</text>
+<text x="70" y="378" font-size="19" font-weight="700" fill="#1e1b4b">UIN Sultan Maulana Hasanuddin Banten · Indonesia</text>
+</g>
+<!-- checker strip + marquee -->
+<rect x="0" y="396" width="1200" height="44" fill="url(#checker)"/>
+<g font-family="Consolas, monospace" font-size="17" font-weight="bold" fill="#ff2e9a">
+<text y="424"><animate attributeName="x" values="1200;-900" dur="16s" repeatCount="indefinite"/>★★★ THANKS FOR VISITING ★ NOW PLAYING: PAC-MAN CONTRIBUTIONS ★ BUILDING SIKURMA ★ ALWAYS LEARNING ★★★</text>
+</g>
+<rect width="1200" height="440" rx="30" fill="none" stroke="#ffffff" stroke-width="4"/>
+<rect x="5" y="5" width="1190" height="430" rx="26" fill="none" stroke="rgba(17,24,39,.35)" stroke-width="2"/>
+</g>
+</svg>
