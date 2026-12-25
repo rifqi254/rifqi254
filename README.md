@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner-clean.svg" alt="Rifqi Maulana" width="100%" />
+<img src="./assets/banner-spiderverse.svg" alt="Rifqi Maulana" width="100%" />
 
 </div>
 
