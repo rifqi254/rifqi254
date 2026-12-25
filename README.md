@@ -35,7 +35,6 @@
 | 🌐 Portfolio | [rifqi254/portfolio](https://github.com/rifqi254/portfolio) | CSS |
 | 🐟 Resep Ikan | [rifqi254/resep-ikan](https://github.com/rifqi254/resep-ikan) | PHP |
 | ⚡ StackBlitz Starters | [rifqi254/stackblitz-starters-gim85dxv](https://github.com/rifqi254/stackblitz-starters-gim85dxv) | JavaScript |
-| 📄 Auliasiti844 | [rifqi254/auliasiti844](https://github.com/rifqi254/auliasiti844) | HTML |
 | 👾 Rifqi254 Profile | [rifqi254/rifqi254](https://github.com/rifqi254/rifqi254) | — |
 
 <img src="./assets/divider-pac.svg" alt="" width="100%" />
