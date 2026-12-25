@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-label="About Me - Rifqi Maulana">
+<defs>
+<linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#290a0a"/><stop offset=".55" stop-color="#180404"/>
+<stop offset="1" stop-color="#1f0703"/>
+</linearGradient>
+<linearGradient id="titlebar" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#991b1b"/><stop offset=".55" stop-color="#dc2626"/>
+<stop offset="1" stop-color="#b91c1c"/>
+</linearGradient>
+<linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ffffff"/><stop offset=".3" stop-color="#fff7ed"/>
+<stop offset=".47" stop-color="#fb923c"/><stop offset=".53" stop-color="#f8fafc"/>
+<stop offset=".72" stop-color="#64748b"/><stop offset="1" stop-color="#e2e8f0"/>
+</linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#f97316"/><stop offset=".55" stop-color="#fb923c"/>
+<stop offset="1" stop-color="#facc15"/>
+</linearGradient>
+<radialGradient id="chromeBall" cx=".32" cy=".28" r=".95">
+<stop offset="0" stop-color="#ffffff"/><stop offset=".3" stop-color="#fed7aa"/>
+<stop offset=".6" stop-color="#fb923c"/><stop offset=".85" stop-color="#7f1d1d"/>
+<stop offset="1" stop-color="#0f172a"/>
+</radialGradient>
+<pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
+<circle cx="6" cy="6" r="2.4" fill="#fdba74" opacity=".16"/>
+</pattern>
+</defs>
+<rect width="1200" height="400" rx="22" fill="url(#panel)" stroke="#fb923c" stroke-width="2"/>
+<rect width="1200" height="400" rx="22" fill="url(#dots)"/>
+<path d="M0,22 Q0,0 22,0 L1178,0 Q1200,0 1200,22 L1200,52 L0,52 Z" fill="url(#titlebar)"/>
+<rect x="0" y="50" width="1200" height="3" fill="url(#accent)"/>
+<circle cx="34" cy="26" r="8" fill="#f87171" stroke="rgba(255,255,255,.7)"/>
+<circle cx="60" cy="26" r="8" fill="#facc15" stroke="rgba(255,255,255,.7)"/>
+<circle cx="86" cy="26" r="8" fill="#fbbf24" stroke="rgba(255,255,255,.7)"/>
+<text x="112" y="32" font-family="Consolas, 'Courier New', monospace" font-size="17" font-weight="bold" letter-spacing="1" fill="#fff7ed">about_me.exe</text>
+<text x="1164" y="32" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#fed7aa">// profile</text>
+<!-- left identity column -->
+<circle cx="176" cy="178" r="76" fill="url(#chromeBall)" stroke="#fed7aa" stroke-width="3"/>
+<ellipse cx="148" cy="140" rx="30" ry="15" fill="#fff" opacity=".9" transform="rotate(-25 148 140)"/>
+<text x="176" y="196" text-anchor="middle" font-family="'Arial Black', 'Segoe UI', Arial, sans-serif" font-size="46" fill="#ffffff" stroke="#140202" stroke-width="1.2">RM</text>
+<circle cx="232" cy="232" r="15" fill="#f97316" stroke="#180404" stroke-width="4">
+<animate attributeName="opacity" values="1;.45;1" dur="1.8s" repeatCount="indefinite"/>
+</circle>
+<text x="176" y="292" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="800" fill="#fff7ed">Rifqi Maulana</text>
+<text x="176" y="320" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#fdba74">Web &amp; Flutter Developer</text>
+<rect x="86" y="336" width="180" height="34" rx="17" fill="rgba(250,204,21,.14)" stroke="#facc15"/>
+<text x="176" y="358" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#fef08a">● OPEN TO COLLABORATE</text>
+<line x1="320" y1="84" x2="320" y2="368" stroke="rgba(251,146,60,.4)" stroke-width="1.5" stroke-dasharray="4 7"/>
+<!-- right info grid -->
+<text x="356" y="116" font-family="'Arial Black', 'Segoe UI', Arial, sans-serif" font-size="34" letter-spacing="2" fill="url(#chrome)" stroke="#140202" stroke-width="1.1">ABOUT ME</text>
+<rect x="358" y="130" width="120" height="6" rx="3" fill="url(#accent)"/>
+<rect x="356" y="146" width="392" height="104" rx="16" fill="rgba(90,20,8,.55)" stroke="rgba(251,146,60,.5)" stroke-width="1.5"/>
+<rect x="356" y="146" width="6" height="104" rx="3" fill="#f97316"/>
+<circle cx="402" cy="198" r="27" fill="rgba(249,115,22,.16)" stroke="#f97316" stroke-width="2"/>
+<text x="402" y="207" text-anchor="middle" font-size="24">🎓</text>
+<text x="440" y="178" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" letter-spacing="2.5" fill="#fdba74">UNIVERSITY</text>
+<text x="440" y="204" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#fff7ed">UIN Sultan Maulana</text><text x="440" y="231" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="400" fill="#fed7aa">Hasanuddin Banten</text>
+<rect x="764" y="146" width="392" height="104" rx="16" fill="rgba(90,20,8,.55)" stroke="rgba(251,146,60,.5)" stroke-width="1.5"/>
+<rect x="764" y="146" width="6" height="104" rx="3" fill="#fb923c"/>
+<circle cx="810" cy="198" r="27" fill="rgba(249,115,22,.16)" stroke="#fb923c" stroke-width="2"/>
+<text x="810" y="207" text-anchor="middle" font-size="24">💻</text>
+<text x="848" y="178" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" letter-spacing="2.5" fill="#fdba74">FOCUS</text>
+<text x="848" y="204" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#fff7ed">Web &amp; Mobile</text><text x="848" y="231" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="400" fill="#fed7aa">Development</text>
+<rect x="356" y="266" width="392" height="104" rx="16" fill="rgba(90,20,8,.55)" stroke="rgba(251,146,60,.5)" stroke-width="1.5"/>
+<rect x="356" y="266" width="6" height="104" rx="3" fill="#facc15"/>
+<circle cx="402" cy="318" r="27" fill="rgba(249,115,22,.16)" stroke="#facc15" stroke-width="2"/>
+<text x="402" y="327" text-anchor="middle" font-size="24">🏫</text>
+<text x="440" y="298" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" letter-spacing="2.5" fill="#fdba74">CURRENT PROJECT</text>
+<text x="440" y="324" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#fff7ed">SIKURMA — Sistem Kurikulum</text><text x="440" y="351" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="400" fill="#fed7aa">Madrasah · MA Negeri 5 Ciamis</text>
+<rect x="764" y="266" width="392" height="104" rx="16" fill="rgba(90,20,8,.55)" stroke="rgba(251,146,60,.5)" stroke-width="1.5"/>
+<rect x="764" y="266" width="6" height="104" rx="3" fill="#facc15"/>
+<circle cx="810" cy="318" r="27" fill="rgba(249,115,22,.16)" stroke="#facc15" stroke-width="2"/>
+<text x="810" y="327" text-anchor="middle" font-size="24">🌐</text>
+<text x="848" y="298" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="bold" letter-spacing="2.5" fill="#fdba74">INTEREST</text>
+<text x="848" y="324" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#fff7ed">Technology &amp;</text><text x="848" y="351" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="400" fill="#fed7aa">Public Policy</text>
+</svg>

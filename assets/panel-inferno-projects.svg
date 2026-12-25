@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 128" width="1200" height="128" role="img" aria-label="FEATURED PROJECTS">
+<defs>
+<linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#290a0a"/><stop offset=".55" stop-color="#180404"/>
+<stop offset="1" stop-color="#1f0703"/>
+</linearGradient>
+<linearGradient id="titlebar" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#991b1b"/><stop offset=".55" stop-color="#dc2626"/>
+<stop offset="1" stop-color="#b91c1c"/>
+</linearGradient>
+<linearGradient id="chrome" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ffffff"/><stop offset=".3" stop-color="#fff7ed"/>
+<stop offset=".47" stop-color="#fb923c"/><stop offset=".53" stop-color="#f8fafc"/>
+<stop offset=".72" stop-color="#64748b"/><stop offset="1" stop-color="#e2e8f0"/>
+</linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#f97316"/><stop offset=".55" stop-color="#fb923c"/>
+<stop offset="1" stop-color="#facc15"/>
+</linearGradient>
+<radialGradient id="chromeBall" cx=".32" cy=".28" r=".95">
+<stop offset="0" stop-color="#ffffff"/><stop offset=".3" stop-color="#fed7aa"/>
+<stop offset=".6" stop-color="#fb923c"/><stop offset=".85" stop-color="#7f1d1d"/>
+<stop offset="1" stop-color="#0f172a"/>
+</radialGradient>
+<pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
+<circle cx="6" cy="6" r="2.4" fill="#fdba74" opacity=".16"/>
+</pattern>
+</defs>
+<rect width="1200" height="128" rx="22" fill="url(#panel)" stroke="#fb923c" stroke-width="2"/>
+<rect width="1200" height="128" rx="22" fill="url(#dots)"/>
+<path d="M0,22 Q0,0 22,0 L1178,0 Q1200,0 1200,22 L1200,52 L0,52 Z" fill="url(#titlebar)"/>
+<rect x="0" y="50" width="1200" height="3" fill="url(#accent)"/>
+<circle cx="34" cy="26" r="8" fill="#f87171" stroke="rgba(255,255,255,.7)"/>
+<circle cx="60" cy="26" r="8" fill="#facc15" stroke="rgba(255,255,255,.7)"/>
+<circle cx="86" cy="26" r="8" fill="#fbbf24" stroke="rgba(255,255,255,.7)"/>
+<text x="112" y="32" font-family="Consolas, 'Courier New', monospace" font-size="17" font-weight="bold" letter-spacing="1" fill="#fff7ed">favorite_projects.exe</text>
+<text x="1164" y="32" text-anchor="end" font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#fed7aa">// selected work</text>
+<circle cx="72" cy="90" r="25" fill="rgba(249,115,22,.16)" stroke="#fbbf24" stroke-width="2.5"/>
+<text x="72" y="99" text-anchor="middle" font-size="24">🚀</text>
+<text x="116" y="102" font-family="'Arial Black', 'Segoe UI', Arial, sans-serif" font-size="32" letter-spacing="2.5" fill="url(#chrome)" stroke="#140202" stroke-width="1.1">FEATURED PROJECTS</text>
+<rect x="118" y="112" width="120" height="5" rx="2.5" fill="url(#accent)"/>
+</svg>
