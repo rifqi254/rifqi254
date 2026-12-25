@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 428" width="1200" height="428" role="img"><rect x="3" y="3" width="1194" height="422" rx="16" fill="#04120d" stroke="#1d7a5f" stroke-width="2.5"/><rect x="14" y="14" width="1172" height="400" rx="12" fill="#06231a" opacity=".45"/><circle cx="44" cy="42" r="6" fill="#3dffc8"/><text x="64" y="50" font-family="'Cascadia Code', Consolas, monospace" font-size="21" fill="#7fb8a4">featured_projects</text><line x1="40" y1="70" x2="1160" y2="70" stroke="#1d7a5f" stroke-width="1.5" opacity=".7"/><rect x="40" y="100" width="1120" height="84" rx="12" fill="#04120d" stroke="#1d7a5f" stroke-width="2"/>
+<text x="72" y="140" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#e6fff5">FreshGuard</text>
+<text x="72" y="168" font-family="'Cascadia Code', Consolas, monospace" font-size="19" fill="#7fb8a4">github.com/rifqi254/freshguard</text>
+<text x="1128" y="152" text-anchor="end" font-family="'Cascadia Code', Consolas, monospace" font-size="22" fill="#3dffc8">-&gt;</text><rect x="40" y="200" width="1120" height="84" rx="12" fill="#04120d" stroke="#1d7a5f" stroke-width="2"/>
+<text x="72" y="240" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#e6fff5">Portfolio</text>
+<text x="72" y="268" font-family="'Cascadia Code', Consolas, monospace" font-size="19" fill="#7fb8a4">github.com/rifqi254/portfolio</text>
+<text x="1128" y="252" text-anchor="end" font-family="'Cascadia Code', Consolas, monospace" font-size="22" fill="#3dffc8">-&gt;</text><rect x="40" y="300" width="1120" height="84" rx="12" fill="#04120d" stroke="#1d7a5f" stroke-width="2"/>
+<text x="72" y="340" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#e6fff5">Resep Ikan</text>
+<text x="72" y="368" font-family="'Cascadia Code', Consolas, monospace" font-size="19" fill="#7fb8a4">github.com/rifqi254/resep-ikan</text>
+<text x="1128" y="352" text-anchor="end" font-family="'Cascadia Code', Consolas, monospace" font-size="22" fill="#3dffc8">-&gt;</text></svg>
