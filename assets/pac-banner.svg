@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Rifqi Maulana">
+<rect x="4" y="4" width="1192" height="332" rx="18" fill="#050510" stroke="#2438ff" stroke-width="4"/><rect x="16" y="16" width="1168" height="308" rx="12" fill="none" stroke="#2438ff" stroke-width="2" opacity=".55"/>
+<g text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<text x="600" y="128" font-size="76" font-weight="800" letter-spacing="6" fill="#ffffff">RIFQI MAULANA</text>
+<text x="600" y="182" font-size="27" font-weight="600" fill="#ffe600">Informatics Student · Web &amp; Flutter Developer</text>
+<text x="600" y="220" font-size="19" fill="#94a3b8">UIN Sultan Maulana Hasanuddin Banten — Indonesia</text>
+</g>
+<path d="M150,262 L175.4,246.1 A30,30 0 1,0 175.4,277.9 Z" fill="#ffe600"><animate attributeName="d" values="M150,262 L173.6,243.5 A30,30 0 1,0 173.6,280.5 Z;M150,262 L179.9,259.9 A30,30 0 1,0 179.9,264.1 Z;M150,262 L173.6,243.5 A30,30 0 1,0 173.6,280.5 Z" dur="0.45s" repeatCount="indefinite"/></path><circle cx="212" cy="262" r="7" fill="#ffb8ae"/><circle cx="252" cy="262" r="7" fill="#ffb8ae"/><circle cx="292" cy="262" r="7" fill="#ffb8ae"/><circle cx="332" cy="262" r="7" fill="#ffb8ae"/><circle cx="372" cy="262" r="7" fill="#ffb8ae"/><circle cx="412" cy="262" r="7" fill="#ffb8ae"/><g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="1.6s" begin="-0s" repeatCount="indefinite"/>
+<path d="M474.5,290.5 L474.5,259.0 A25.5,25.5 0 0,1 525.5,259.0 L525.5,290.5 L517.0,280.0 L508.5,290.5 L500.0,280.0 L491.5,290.5 L483.0,280.0 L474.5,290.5 Z" fill="#ff0000"/>
+<ellipse cx="488.0" cy="253.0" rx="9.0" ry="11.2" fill="#ffffff"/>
+<ellipse cx="512.0" cy="253.0" rx="9.0" ry="11.2" fill="#ffffff"/>
+<circle cx="491.8" cy="253.0" r="5.1" fill="#2121de"/>
+<circle cx="515.8" cy="253.0" r="5.1" fill="#2121de"/>
+</g><g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="1.6s" begin="-0.3s" repeatCount="indefinite"/>
+<path d="M554.5,290.5 L554.5,259.0 A25.5,25.5 0 0,1 605.5,259.0 L605.5,290.5 L597.0,280.0 L588.5,290.5 L580.0,280.0 L571.5,290.5 L563.0,280.0 L554.5,290.5 Z" fill="#00e5ff"/>
+<ellipse cx="568.0" cy="253.0" rx="9.0" ry="11.2" fill="#ffffff"/>
+<ellipse cx="592.0" cy="253.0" rx="9.0" ry="11.2" fill="#ffffff"/>
+<circle cx="571.8" cy="253.0" r="5.1" fill="#2121de"/>
+<circle cx="595.8" cy="253.0" r="5.1" fill="#2121de"/>
+</g><g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="1.6s" begin="-0.6s" repeatCount="indefinite"/>
+<path d="M634.5,290.5 L634.5,259.0 A25.5,25.5 0 0,1 685.5,259.0 L685.5,290.5 L677.0,280.0 L668.5,290.5 L660.0,280.0 L651.5,290.5 L643.0,280.0 L634.5,290.5 Z" fill="#ffb847"/>
+<ellipse cx="648.0" cy="253.0" rx="9.0" ry="11.2" fill="#ffffff"/>
+<ellipse cx="672.0" cy="253.0" rx="9.0" ry="11.2" fill="#ffffff"/>
+<circle cx="651.8" cy="253.0" r="5.1" fill="#2121de"/>
+<circle cx="675.8" cy="253.0" r="5.1" fill="#2121de"/>
+</g><circle cx="740" cy="262" r="7" fill="#ffb8ae"/><circle cx="780" cy="262" r="7" fill="#ffb8ae"/><circle cx="820" cy="262" r="7" fill="#ffb8ae"/><circle cx="860" cy="262" r="7" fill="#ffb8ae"/><circle cx="900" cy="262" r="7" fill="#ffb8ae"/><circle cx="940" cy="262" r="7" fill="#ffb8ae"/><circle cx="1010" cy="262" r="16" fill="#ffe600"><animate attributeName="r" values="16;20;16" dur="0.9s" repeatCount="indefinite"/></circle>
+</svg>
