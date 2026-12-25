@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="Rifqi Maulana">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#101a2e"/></linearGradient></defs>
+<rect width="1200" height="240" rx="16" fill="url(#bg)"/>
+<rect x="0" y="234" width="1200" height="6" fill="#ffe600"/>
+<g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<text x="64" y="104" font-size="54" font-weight="800" fill="#f8fafc">Rifqi Maulana</text>
+<text x="66" y="146" font-size="23" font-weight="600" fill="#ffe600">Informatics Student · Web &amp; Flutter Developer</text>
+<text x="66" y="182" font-size="18" fill="#94a3b8">UIN Sultan Maulana Hasanuddin Banten — Indonesia</text>
+</g>
+<path d="M880,120 L908.8,102.0 A34,34 0 1,0 908.8,138.0 Z" fill="#ffe600"><animate attributeName="d" values="M880,120 L906.8,99.1 A34,34 0 1,0 906.8,140.9 Z;M880,120 L913.9,117.6 A34,34 0 1,0 913.9,122.4 Z;M880,120 L906.8,99.1 A34,34 0 1,0 906.8,140.9 Z" dur="0.45s" repeatCount="indefinite"/></path>
+<circle cx="938" cy="120" r="7" fill="#ffb8ae"/><circle cx="974" cy="120" r="7" fill="#ffb8ae"/><circle cx="1010" cy="120" r="7" fill="#ffb8ae"/>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="1.6s" begin="-0.2s" repeatCount="indefinite"/>
+<path d="M1063.0,145.7 L1063.0,117.3 A23.0,23.0 0 0,1 1109.0,117.3 L1109.0,145.7 L1101.3,136.2 L1093.6,145.7 L1086.0,136.2 L1078.3,145.7 L1070.7,136.2 L1063.0,145.7 Z" fill="#ff0000"/>
+<ellipse cx="1075.2" cy="111.9" rx="8.1" ry="10.1" fill="#ffffff"/>
+<ellipse cx="1096.8" cy="111.9" rx="8.1" ry="10.1" fill="#ffffff"/>
+<circle cx="1078.6" cy="111.9" r="4.6" fill="#2121de"/>
+<circle cx="1100.2" cy="111.9" r="4.6" fill="#2121de"/>
+</g>
+</svg>
