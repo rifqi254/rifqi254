@@ -2,27 +2,11 @@
 
 <img src="./assets/banner-spiderverse.svg" alt="Rifqi Maulana" width="100%" />
 
-</div>
+<img src="./assets/pac-about.svg" alt="About Me" width="100%" />
 
-## About Me
+<img src="./assets/pac-stack.svg" alt="Tech Stack" width="100%" />
 
-- 🎓 Mahasiswa Informatika di **UIN Sultan Maulana Hasanuddin Banten**
-- 💻 Suka membangun **web dan aplikasi mobile** yang rapi, cepat, dan enak dipakai
-- 🏫 Sedang membangun **SIKURMA** — Sistem Kurikulum Madrasah untuk **MA Negeri 5 Ciamis**
-- 🌐 Tertarik pada teknologi dan kebijakan publik
-- 🤝 Terbuka untuk kolaborasi
-
-## Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,python,flutter,git,github&theme=dark&perline=7" alt="Tech Stack" />
-
-</div>
-
-## Pac-Man Contributions
-
-<div align="center">
+<img src="./assets/pac-pacman.svg" alt="Pac-Man Contributions" width="100%" />
 
 <picture>
   <source
@@ -40,23 +24,15 @@
   />
 </picture>
 
-</div>
+<img src="./assets/pac-projects.svg" alt="Featured Projects" width="100%" />
 
-## Featured Projects
+[**FreshGuard**](https://github.com/rifqi254/freshguard) &nbsp;·&nbsp; [**Portfolio**](https://github.com/rifqi254/portfolio) &nbsp;·&nbsp; [**Resep Ikan**](https://github.com/rifqi254/resep-ikan)
 
-| Project | Repository |
-| --- | --- |
-| 🍎 FreshGuard | [rifqi254/freshguard](https://github.com/rifqi254/freshguard) |
-| 🌐 Portfolio | [rifqi254/portfolio](https://github.com/rifqi254/portfolio) |
-| 🐟 Resep Ikan | [rifqi254/resep-ikan](https://github.com/rifqi254/resep-ikan) |
+<img src="./assets/pac-stats.svg" alt="GitHub Stats" width="100%" />
 
-## GitHub Stats
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=rifqi254&show_icons=true&hide_border=false&border_color=2438ff&bg_color=050510&title_color=ffe600&icon_color=ff0000&text_color=e5e7eb&ring_color=ffe600" alt="GitHub Stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rifqi254&layout=compact&hide_border=false&border_color=2438ff&bg_color=050510&title_color=ffe600&text_color=e5e7eb" alt="Top Languages" />
 
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=rifqi254&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rifqi254&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
-
-<img src="https://streak-stats.demolab.com/?user=rifqi254&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com/?user=rifqi254&hide_border=false&border=2438FF&background=050510&ring=FFE600&fire=FF0000&currStreakLabel=FFE600&sideLabels=E5E7EB&dates=FFB8AE&currStreakNum=E5E7EB&sideNums=E5E7EB" alt="GitHub Streak" />
 
 </div>

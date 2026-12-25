@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 122" width="1200" height="122" role="img" aria-label="GITHUB STATS"><rect x="4" y="4" width="1192" height="114" rx="18" fill="#050510" stroke="#2438ff" stroke-width="4"/><rect x="16" y="16" width="1168" height="90" rx="12" fill="none" stroke="#2438ff" stroke-width="2" opacity=".55"/><path d="M76,58 L93.8,46.9 A21,21 0 1,0 93.8,69.1 Z" fill="#ffe600"><animate attributeName="d" values="M76,58 L92.5,45.1 A21,21 0 1,0 92.5,70.9 Z;M76,58 L96.9,56.5 A21,21 0 1,0 96.9,59.5 Z;M76,58 L92.5,45.1 A21,21 0 1,0 92.5,70.9 Z" dur="0.45s" repeatCount="indefinite"/></path>
+<circle cx="118" cy="58" r="5" fill="#ffb8ae"/><circle cx="152" cy="58" r="5" fill="#ffb8ae"/><circle cx="186" cy="58" r="5" fill="#ffb8ae"/>
+<text x="248" y="72" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="4" fill="#ffffff">GITHUB STATS</text>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="1.6s" begin="-0.2s" repeatCount="indefinite"/>
+<path d="M1068.2,77.9 L1068.2,55.9 A17.9,17.9 0 0,1 1103.9,55.9 L1103.9,77.9 L1097.9,70.6 L1092.0,77.9 L1086.0,70.6 L1080.1,77.9 L1074.1,70.6 L1068.2,77.9 Z" fill="#00e5ff"/>
+<ellipse cx="1077.6" cy="51.7" rx="6.3" ry="7.9" fill="#ffffff"/>
+<ellipse cx="1094.4" cy="51.7" rx="6.3" ry="7.9" fill="#ffffff"/>
+<circle cx="1080.2" cy="51.7" r="3.6" fill="#2121de"/>
+<circle cx="1097.0" cy="51.7" r="3.6" fill="#2121de"/>
+</g>
+<circle cx="940" cy="58" r="5" fill="#ffb8ae"/><circle cx="974" cy="58" r="5" fill="#ffb8ae"/><circle cx="1008" cy="58" r="5" fill="#ffb8ae"/>
+<line x1="48" y1="98" x2="1152" y2="98" stroke="#2438ff" stroke-width="3"/></svg>

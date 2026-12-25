@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 428" width="1200" height="428" role="img" aria-label="TECH STACK"><rect x="4" y="4" width="1192" height="420" rx="18" fill="#050510" stroke="#2438ff" stroke-width="4"/><rect x="16" y="16" width="1168" height="396" rx="12" fill="none" stroke="#2438ff" stroke-width="2" opacity=".55"/><path d="M76,58 L93.8,46.9 A21,21 0 1,0 93.8,69.1 Z" fill="#ffe600"><animate attributeName="d" values="M76,58 L92.5,45.1 A21,21 0 1,0 92.5,70.9 Z;M76,58 L96.9,56.5 A21,21 0 1,0 96.9,59.5 Z;M76,58 L92.5,45.1 A21,21 0 1,0 92.5,70.9 Z" dur="0.45s" repeatCount="indefinite"/></path>
+<circle cx="118" cy="58" r="5" fill="#ffb8ae"/><circle cx="152" cy="58" r="5" fill="#ffb8ae"/><circle cx="186" cy="58" r="5" fill="#ffb8ae"/>
+<text x="248" y="72" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="4" fill="#ffffff">TECH STACK</text>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="1.6s" begin="-0.2s" repeatCount="indefinite"/>
+<path d="M1068.2,77.9 L1068.2,55.9 A17.9,17.9 0 0,1 1103.9,55.9 L1103.9,77.9 L1097.9,70.6 L1092.0,77.9 L1086.0,70.6 L1080.1,77.9 L1074.1,70.6 L1068.2,77.9 Z" fill="#00e5ff"/>
+<ellipse cx="1077.6" cy="51.7" rx="6.3" ry="7.9" fill="#ffffff"/>
+<ellipse cx="1094.4" cy="51.7" rx="6.3" ry="7.9" fill="#ffffff"/>
+<circle cx="1080.2" cy="51.7" r="3.6" fill="#2121de"/>
+<circle cx="1097.0" cy="51.7" r="3.6" fill="#2121de"/>
+</g>
+<circle cx="940" cy="58" r="5" fill="#ffb8ae"/><circle cx="974" cy="58" r="5" fill="#ffb8ae"/><circle cx="1008" cy="58" r="5" fill="#ffb8ae"/>
+<line x1="48" y1="98" x2="1152" y2="98" stroke="#2438ff" stroke-width="3"/><rect x="48" y="128" width="352" height="112" rx="14" fill="#0a0a24" stroke="#2438ff" stroke-width="2.5"/>
+<rect x="70" y="152" width="64" height="64" rx="14" fill="#e34f26"/>
+<text x="102" y="194" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="800" fill="#ffffff">H5</text>
+<text x="156" y="182" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#ffffff">HTML5</text>
+<text x="156" y="214" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#94a3b8">Markup</text><rect x="424" y="128" width="352" height="112" rx="14" fill="#0a0a24" stroke="#2438ff" stroke-width="2.5"/>
+<rect x="446" y="152" width="64" height="64" rx="14" fill="#1572b6"/>
+<text x="478" y="194" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="800" fill="#ffffff">C3</text>
+<text x="532" y="182" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#ffffff">CSS3</text>
+<text x="532" y="214" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#94a3b8">Styling</text><rect x="800" y="128" width="352" height="112" rx="14" fill="#0a0a24" stroke="#2438ff" stroke-width="2.5"/>
+<rect x="822" y="152" width="64" height="64" rx="14" fill="#f7df1e"/>
+<text x="854" y="194" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="800" fill="#ffffff">JS</text>
+<text x="908" y="182" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#ffffff">JavaScript</text>
+<text x="908" y="214" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#94a3b8">Language</text><rect x="48" y="260" width="352" height="112" rx="14" fill="#0a0a24" stroke="#2438ff" stroke-width="2.5"/>
+<rect x="70" y="284" width="64" height="64" rx="14" fill="#3776ab"/>
+<text x="102" y="326" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="800" fill="#ffffff">Py</text>
+<text x="156" y="314" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#ffffff">Python</text>
+<text x="156" y="346" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#94a3b8">Language</text><rect x="424" y="260" width="352" height="112" rx="14" fill="#0a0a24" stroke="#2438ff" stroke-width="2.5"/>
+<rect x="446" y="284" width="64" height="64" rx="14" fill="#02569b"/>
+<text x="478" y="326" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="800" fill="#ffffff">Fl</text>
+<text x="532" y="314" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#ffffff">Flutter</text>
+<text x="532" y="346" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#94a3b8">Mobile</text><rect x="800" y="260" width="352" height="112" rx="14" fill="#0a0a24" stroke="#2438ff" stroke-width="2.5"/>
+<rect x="822" y="284" width="64" height="64" rx="14" fill="#f05032"/>
+<text x="854" y="326" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="800" fill="#ffffff">Git</text>
+<text x="908" y="314" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#ffffff">Git &amp; GitHub</text>
+<text x="908" y="346" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="19" fill="#94a3b8">Version Control</text></svg>
