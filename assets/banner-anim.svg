@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Rifqi Maulana">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#050510"/><stop offset="1" stop-color="#101a3e"/></linearGradient></defs>
+<rect width="1200" height="260" rx="16" fill="url(#bg)"/>
+<rect x="10" y="10" width="1180" height="240" rx="12" fill="none" stroke="#2438ff" stroke-width="3"/>
+<g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+<text x="64" y="96" font-size="56" font-weight="800" fill="#f8fafc">Rifqi Maulana</text>
+<text x="66" y="138" font-size="23" font-weight="600" fill="#ffe600">Informatics Student · Web &amp; Flutter Developer</text>
+<text x="66" y="172" font-size="18" fill="#94a3b8">UIN Sultan Maulana Hasanuddin Banten — Indonesia</text>
+</g>
+<circle cx="90" cy="218" r="6" fill="#ffb8ae"/><circle cx="128" cy="218" r="6" fill="#ffb8ae"/><circle cx="166" cy="218" r="6" fill="#ffb8ae"/><circle cx="204" cy="218" r="6" fill="#ffb8ae"/><circle cx="242" cy="218" r="6" fill="#ffb8ae"/><circle cx="280" cy="218" r="6" fill="#ffb8ae"/><circle cx="318" cy="218" r="6" fill="#ffb8ae"/><circle cx="356" cy="218" r="6" fill="#ffb8ae"/><circle cx="394" cy="218" r="6" fill="#ffb8ae"/><circle cx="432" cy="218" r="6" fill="#ffb8ae"/><circle cx="470" cy="218" r="6" fill="#ffb8ae"/><circle cx="508" cy="218" r="6" fill="#ffb8ae"/><circle cx="546" cy="218" r="6" fill="#ffb8ae"/><circle cx="584" cy="218" r="6" fill="#ffb8ae"/><circle cx="622" cy="218" r="6" fill="#ffb8ae"/><circle cx="660" cy="218" r="6" fill="#ffb8ae"/><circle cx="698" cy="218" r="6" fill="#ffb8ae"/><circle cx="736" cy="218" r="6" fill="#ffb8ae"/><circle cx="774" cy="218" r="6" fill="#ffb8ae"/><circle cx="812" cy="218" r="6" fill="#ffb8ae"/><circle cx="850" cy="218" r="6" fill="#ffb8ae"/><circle cx="888" cy="218" r="6" fill="#ffb8ae"/><circle cx="926" cy="218" r="6" fill="#ffb8ae"/><circle cx="964" cy="218" r="6" fill="#ffb8ae"/><circle cx="1002" cy="218" r="6" fill="#ffb8ae"/><circle cx="1040" cy="218" r="6" fill="#ffb8ae"/><circle cx="1078" cy="218" r="6" fill="#ffb8ae"/><circle cx="1116" cy="218" r="6" fill="#ffb8ae"/><circle cx="1154" cy="218" r="6" fill="#ffb8ae"/><circle cx="1192" cy="218" r="6" fill="#ffb8ae"/>
+<g>
+<animateTransform attributeName="transform" type="translate" values="-420 0;1320 0" dur="10s" repeatCount="indefinite"/>
+<path d="M0,218 L20.4,205.3 A24,24 0 1,0 20.4,230.7 Z" fill="#ffe600"><animate attributeName="d" values="M0,218 L18.9,203.2 A24,24 0 1,0 18.9,232.8 Z;M0,218 L23.9,216.3 A24,24 0 1,0 23.9,219.7 Z;M0,218 L18.9,203.2 A24,24 0 1,0 18.9,232.8 Z" dur="0.45s" repeatCount="indefinite"/></path>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="1.6s" begin="-0s" repeatCount="indefinite"/>
+<path d="M-105.5,239.8 L-105.5,215.7 A19.5,19.5 0 0,1 -66.5,215.7 L-66.5,239.8 L-73.0,231.8 L-79.5,239.8 L-86.0,231.8 L-92.5,239.8 L-99.0,231.8 L-105.5,239.8 Z" fill="#ff0000"/>
+<ellipse cx="-95.2" cy="211.1" rx="6.9" ry="8.6" fill="#ffffff"/>
+<ellipse cx="-76.8" cy="211.1" rx="6.9" ry="8.6" fill="#ffffff"/>
+<circle cx="-92.3" cy="211.1" r="3.9" fill="#2121de"/>
+<circle cx="-73.9" cy="211.1" r="3.9" fill="#2121de"/>
+</g>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="1.6s" begin="-0.3s" repeatCount="indefinite"/>
+<path d="M-171.6,239.8 L-171.6,215.7 A19.5,19.5 0 0,1 -132.5,215.7 L-132.5,239.8 L-139.0,231.8 L-145.5,239.8 L-152.0,231.8 L-158.5,239.8 L-165.0,231.8 L-171.6,239.8 Z" fill="#00e5ff"/>
+<ellipse cx="-161.2" cy="211.1" rx="6.9" ry="8.6" fill="#ffffff"/>
+<ellipse cx="-142.8" cy="211.1" rx="6.9" ry="8.6" fill="#ffffff"/>
+<circle cx="-158.3" cy="211.1" r="3.9" fill="#2121de"/>
+<circle cx="-139.9" cy="211.1" r="3.9" fill="#2121de"/>
+</g>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="1.6s" begin="-0.6s" repeatCount="indefinite"/>
+<path d="M-237.6,239.8 L-237.6,215.7 A19.5,19.5 0 0,1 -198.5,215.7 L-198.5,239.8 L-205.0,231.8 L-211.5,239.8 L-218.0,231.8 L-224.5,239.8 L-231.0,231.8 L-237.6,239.8 Z" fill="#ffb847"/>
+<ellipse cx="-227.2" cy="211.1" rx="6.9" ry="8.6" fill="#ffffff"/>
+<ellipse cx="-208.8" cy="211.1" rx="6.9" ry="8.6" fill="#ffffff"/>
+<circle cx="-224.3" cy="211.1" r="3.9" fill="#2121de"/>
+<circle cx="-205.9" cy="211.1" r="3.9" fill="#2121de"/>
+</g>
+</g>
+</svg>
