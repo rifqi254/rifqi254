@@ -1,47 +1,89 @@
-<img src="./assets/banner-anim.svg" alt="Rifqi Maulana" width="100%" />
+<div align="center">
 
-## 👾 About Me
+<img src="./assets/doom-banner.svg" alt="Rifqi Maulana" width="100%" />
 
-- 🎓 Mahasiswa Informatika di **UIN Sultan Maulana Hasanuddin Banten**
-- 💻 Membangun **web dan aplikasi mobile** yang rapi, cepat, dan enak dipakai
-- 🏫 Sedang membangun **SIKURMA** — Sistem Kurikulum Madrasah untuk **MA Negeri 5 Ciamis**
-- 🌐 Tertarik pada teknologi dan kebijakan publik
-- 🤝 Terbuka untuk kolaborasi
+### Rifqi Maulana
 
-<img src="./assets/divider-pac.svg" alt="" width="100%" />
+Informatics Student
 
-## 🛠️ Tech Stack
+Web & Flutter Developer
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,flutter,php,git,github&theme=dark&perline=8" alt="Tech Stack" />
+UIN Sultan Maulana Hasanuddin Banten
 
-<img src="./assets/divider-pac.svg" alt="" width="100%" />
+Indonesia
 
-## 🕹️ Pac-Man Contributions
+Open to Collaborate
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rifqi254/rifqi254/output/pacman-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rifqi254/rifqi254/output/pacman-contribution-graph-light.svg" />
-  <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/rifqi254/rifqi254/output/pacman-contribution-graph-light.svg" width="100%" />
-</picture>
+<img src="./assets/doom-divider.svg" alt="" width="100%" />
 
-<img src="./assets/divider-pac.svg" alt="" width="100%" />
+## About Me
 
-## 🚀 Featured Projects
+Mahasiswa Informatika di UIN Sultan Maulana Hasanuddin Banten
 
-| Project | Repository | Language |
-| --- | --- | --- |
-| 🍎 FreshGuard | [rifqi254/freshguard](https://github.com/rifqi254/freshguard) | — |
-| 🏔️ RickenMorti Store | [rifqi254/rickenmorti-store](https://github.com/rifqi254/rickenmorti-store) | HTML |
-| 🌐 Portfolio | [rifqi254/portfolio](https://github.com/rifqi254/portfolio) | CSS |
-| 🐟 Resep Ikan | [rifqi254/resep-ikan](https://github.com/rifqi254/resep-ikan) | PHP |
-| ⚡ StackBlitz Starters | [rifqi254/stackblitz-starters-gim85dxv](https://github.com/rifqi254/stackblitz-starters-gim85dxv) | JavaScript |
-| 👾 Rifqi254 Profile | [rifqi254/rifqi254](https://github.com/rifqi254/rifqi254) | — |
+Membangun web dan aplikasi mobile yang rapi, cepat, dan enak dipakai
 
-<img src="./assets/divider-pac.svg" alt="" width="100%" />
+Sedang membangun SIKURMA — Sistem Kurikulum Madrasah untuk MA Negeri 5 Ciamis
 
-## 📊 GitHub Stats
+Tertarik pada teknologi dan kebijakan publik
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=rifqi254&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rifqi254&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+Terbuka untuk kolaborasi
 
-<img src="./assets/divider-pac.svg" alt="" width="100%" />
+<img src="./assets/doom-divider.svg" alt="" width="100%" />
+
+## Tech Stack
+
+HTML5
+
+CSS3
+
+JavaScript
+
+Python
+
+Flutter
+
+PHP
+
+Git & GitHub
+
+<img src="./assets/doom-divider.svg" alt="" width="100%" />
+
+## Contribution Activity
+
+<img src="./assets/doom-contrib.svg" alt="Contribution Activity" width="100%" />
+
+<img src="./assets/doom-divider.svg" alt="" width="100%" />
+
+## Featured Projects
+
+### [FreshGuard](https://github.com/rifqi254/freshguard)
+
+### [RickenMorti Store](https://github.com/rifqi254/rickenmorti-store)
+
+HTML
+
+### [Portfolio](https://github.com/rifqi254/portfolio)
+
+CSS
+
+### [Resep Ikan](https://github.com/rifqi254/resep-ikan)
+
+PHP
+
+### [StackBlitz Starters](https://github.com/rifqi254/stackblitz-starters-gim85dxv)
+
+JavaScript
+
+### [Rifqi254 Profile](https://github.com/rifqi254/rifqi254)
+
+<img src="./assets/doom-divider.svg" alt="" width="100%" />
+
+## GitHub Stats
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=rifqi254&show_icons=true&hide_border=true&bg_color=04150c&title_color=4ade80&icon_color=22c55e&text_color=e2e8f0&ring_color=22c55e" alt="GitHub Stats" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rifqi254&layout=compact&hide_border=true&bg_color=04150c&title_color=4ade80&text_color=e2e8f0" alt="Top Languages" />
+
+<img src="./assets/doom-divider.svg" alt="" width="100%" />
+
+</div>
