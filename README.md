@@ -2,7 +2,8 @@
 <img src="./assets/pac3d-banner.svg" alt="Rifqi Maulana" width="100%" />
 <img src="./assets/pac3d-about.svg" alt="About Me" width="100%" />
 <img src="./assets/pac3d-stack.svg" alt="Tech Stack" width="100%" />
-<img src="./assets/pac3d-contrib.svg" alt="Contribution Activity" width="100%" />
+<img src="./assets/pac3d-contrib-head.svg" alt="Pac-Man Contributions" width="100%" />
+<img src="https://raw.githubusercontent.com/rifqi254/rifqi254/output/pacman-contribution-graph-dark.svg" alt="Pac-Man Contribution Graph" width="100%" />
 <img src="./assets/pac3d-projects-head.svg" alt="Featured Projects" width="100%" />
 <a href="https://github.com/rifqi254/freshguard"><img src="./assets/pac3d-proj-freshguard.svg" alt="freshguard" width="100%" /></a>
 <a href="https://github.com/rifqi254/rickenmorti-store"><img src="./assets/pac3d-proj-rickenmorti-store.svg" alt="rickenmorti-store" width="100%" /></a>
