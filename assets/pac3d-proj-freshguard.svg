@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 112" width="1200" height="112" role="img"><defs>
+<radialGradient id="pac" cx=".35" cy=".3" r=".85">
+<stop offset="0" stop-color="#fff7ae"/><stop offset=".45" stop-color="#ffe600"/><stop offset="1" stop-color="#d97706"/></radialGradient>
+<radialGradient id="gred" cx=".35" cy=".25" r=".9">
+<stop offset="0" stop-color="#fca5a5"/><stop offset=".5" stop-color="#ff0000"/><stop offset="1" stop-color="#7f1d1d"/></radialGradient>
+<radialGradient id="gcyan" cx=".35" cy=".25" r=".9">
+<stop offset="0" stop-color="#a5f3fc"/><stop offset=".5" stop-color="#00e5ff"/><stop offset="1" stop-color="#155e75"/></radialGradient>
+<radialGradient id="gorange" cx=".35" cy=".25" r=".9">
+<stop offset="0" stop-color="#fed7aa"/><stop offset=".5" stop-color="#ffb847"/><stop offset="1" stop-color="#9a3412"/></radialGradient>
+<linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#0b0b2a"/><stop offset="1" stop-color="#050510"/></linearGradient>
+<filter id="shadow" x="-40%" y="-40%" width="180%" height="180%">
+<feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#000000" flood-opacity=".65"/></filter>
+<filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+<feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#2438ff" flood-opacity=".9"/></filter>
+</defs><rect width="1200" height="112" fill="url(#panel)"/><rect x="10" y="10" width="1180" height="92" rx="18" fill="none" stroke="#2438ff" stroke-width="5" filter="url(#glow)"/><rect x="24" y="24" width="1152" height="64" rx="12" fill="none" stroke="#2438ff" stroke-width="2" opacity=".55"/><ellipse cx="110" cy="88.2" rx="19" ry="8" fill="#000" opacity=".55"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="1.7s" begin="-0.2s" repeatCount="indefinite"/>
+<path d="M87.7,79.2 L87.7,51.1 A22.3,22.3 0 0,1 132.3,51.1 L132.3,79.2 L124.9,70.6 L117.4,79.2 L110.0,70.6 L102.6,79.2 L95.1,70.6 L87.7,79.2 Z" fill="url(#gred)" filter="url(#shadow)"/>
+<ellipse cx="100" cy="39" rx="9" ry="6" fill="#ffffff" opacity=".5" transform="rotate(-22 100 39)"/>
+<ellipse cx="101" cy="47" rx="7" ry="9" fill="#ffffff"/>
+<ellipse cx="119" cy="47" rx="7" ry="9" fill="#ffffff"/>
+<circle cx="104" cy="47" r="4" fill="#2121de"/>
+<circle cx="123" cy="47" r="4" fill="#2121de"/>
+</g><text x="600" y="52" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="29" font-weight="800" fill="#f8fafc">FreshGuard</text><text x="600" y="84" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#a5b4fc">github.com/rifqi254/freshguard</text><ellipse cx="1092" cy="90" rx="20" ry="10" fill="#000" opacity=".55"/>
+<path d="M1092,56 L1111.9,42.6 A24,24 0 1,0 1111.9,69.4 Z" fill="url(#pac)" filter="url(#shadow)">
+<animate attributeName="d" values="M1092,56 L1110.4,40.6 A24,24 0 1,0 1110.4,71.4 Z;M1092,56 L1116.0,54.7 A24,24 0 1,0 1116.0,57.3 Z;M1092,56 L1110.4,40.6 A24,24 0 1,0 1110.4,71.4 Z" dur="0.45s" repeatCount="indefinite"/></path>
+<ellipse cx="1084" cy="45" rx="8" ry="4" fill="#ffffff" opacity=".55" transform="rotate(-24 1084 45)"/></svg>
